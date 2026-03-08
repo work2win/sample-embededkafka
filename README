@@ -1,0 +1,13 @@
+Embedded Kafka is a lightweight, in-memory Apache Kafka broker that runs directly within a JVM application or test process, eliminating the need for an external, standalone Kafka cluster.
+It is primarily used for integration testing of Kafka-based applications, enabling fast, isolated, and repeatable tests.
+
+1) dependency: 'spring-kafka-test'
+<dependency>
+    <groupId>org.springframework.kafka</groupId>
+    <artifactId>spring-kafka-test</artifactId>
+    <scope>test</scope>
+</dependency>
+
+2) Annotations - @SpringBootTest, @EmbeddedKafka, @DirtiesContext
+
+3) Sample testcase SampleEmbededkafkaApplicationTests.java
